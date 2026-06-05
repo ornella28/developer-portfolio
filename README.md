@@ -10,7 +10,7 @@ This portfolio contains selected projects completed during my Full Stack Java De
 
 ---
 
-# Technical Skills
+# 🛠️ Technical Skills
 
 ## Backend
 
@@ -53,7 +53,7 @@ This portfolio contains selected projects completed during my Full Stack Java De
 
 ---
 
-# Featured Projects
+# 🚀 Featured Projects
 
 ## Flight Reservation System
 
@@ -70,6 +70,10 @@ Create a full-stack flight reservation application where users can search flight
 * Rest APIs
 * Spring AI
 * OpenAI API
+
+  ### Diagram
+  <img width="1010" height="958" alt="mermaid-diagram (2)" src="https://github.com/user-attachments/assets/bac5a526-32f6-400e-9e00-8f7d0c30d1e1" />
+
 
 ### Key Features
 
@@ -94,7 +98,7 @@ Create a full-stack flight reservation application where users can search flight
 
 The project includes an AI assistant built with Spring AI and OpenAI. The assistant can answer flight-related questions and guide users through the reservation process. This helped me practice how AI can be integrated into a real full-stack application through a backend REST endpoint and a frontend chat interface.
 
-**GitHub Repository:** Add link
+**GitHub Repository:** https://github.com/ornella28/FlightReservationUI-SpringAI.git
 
 ---
 
@@ -112,6 +116,10 @@ Build an AI-powered application that evaluates a resume against a job descriptio
 * OpenAI API
 * Apache Tika
 
+  ### Diagram
+  <img width="834" height="1354" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/d130594e-99d4-4aef-9454-3791330da16a" />
+
+
 ### Key Features
 
 * Resume PDF upload
@@ -128,7 +136,7 @@ Build an AI-powered application that evaluates a resume against a job descriptio
 * REST API design
 * Privacy-aware application design
 
-**GitHub Repository:** Add link
+**GitHub Repository:** https://github.com/ornella28/resumeEvaluator-SpringAi.git
 
 ---
 
@@ -147,6 +155,10 @@ Develop a secure subscription management system with authentication, authorizati
 * Redis
 * MySQL
 
+  ### Diagram
+  <img width="939" height="1354" alt="mermaid-diagram (1)" src="https://github.com/user-attachments/assets/96140838-de73-4d45-8636-7da8adb43c4c" />
+
+
 ### Key Features
 
 * User authentication
@@ -162,7 +174,7 @@ Develop a secure subscription management system with authentication, authorizati
 * Business logic implementation
 * Layered architecture
 
-**GitHub Repository:** Add link
+**GitHub Repository:** https://github.com/ornella28/resumeEvaluator-SpringAi.git
 
 ---
 
@@ -181,6 +193,10 @@ Build a backend system for managing products, categories, customers, and orders.
 * Spring Data JPA
 * MySQL
 
+  ### Diagram
+  <img width="1334" height="1354" alt="mermaid-diagram (3)" src="https://github.com/user-attachments/assets/53f28077-4521-4c9b-9e0d-fabedcbc030d" />
+
+
 ### Key Features
 
 * Product management
@@ -196,30 +212,12 @@ Build a backend system for managing products, categories, customers, and orders.
 * Service layer architecture
 * Transaction management
 
-**GitHub Repository:** Add link
-
----
-
-# Professional Background
-
-### Cybersecurity Experience
-
-Prior to software development, I worked as a Cyber Security Analyst where I gained experience in:
-
-* Security monitoring
-* Incident handling
-* Microsoft Sentinel
-* Microsoft Defender
-* Threat analysis
-* Security investigations
-
-This experience influences how I approach software development, with a strong focus on security, reliability, and maintainability.
+**GitHub Repository:** (https://github.com/ornella28/ecommercePlatform-SpringBootDataJPA.git)
 
 ---
 
 
-# Contact
 
-LinkedIn: Add LinkedIn URL
 
-GitHub: Add GitHub URL
+
+
