@@ -1,12 +1,19 @@
-# developer-portfolio
-Portfolio showcasing Java, Spring Boot, React, AI, and secure software development projects completed during my Full Stack Java Developer studies.
+
 # Ange Ornella Nibaruta
 
-## Full Stack Java Developer
+## Full Stack Java Developer | AI Enthusiast
 
-Welcome to my portfolio repository.
+![Java](https://img.shields.io/badge/Java-25-orange)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.5-6DB33F)
+![React](https://img.shields.io/badge/React-19-61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6)
+![Docker](https://img.shields.io/badge/Docker-2496ED)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1)
+![Redis](https://img.shields.io/badge/Redis-DC382D)
 
-This portfolio contains selected projects completed during my Full Stack Java Developer studies. The projects demonstrate my experience with Java, Spring Boot, React, TypeScript, databases, REST APIs, security concepts, and AI integration.
+I am a Full Stack Java Developer passionate about backend development, AI and building software that solves real-world problems. This portfolio showcases selected projects developed during my studies, demonstrating my experience with Java, Spring Boot, React, REST APIs, databases, security and AI integration.
+
+I enjoy learning new technologies, solving challenging problems and collaborating with others. My goal is to continue growing as a software engineer while building reliable and intelligent applications.
 
 ---
 
@@ -63,6 +70,11 @@ Create a full-stack flight reservation application where users can search flight
 
 ### Technologies
 
+![Java](https://img.shields.io/badge/Java-25-orange)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.5-6DB33F)
+![React](https://img.shields.io/badge/React-19-61DAFB)
+![REST API](https://img.shields.io/badge/REST-API-blue)
+
 * Spring Boot
 * Java
 * React
@@ -110,6 +122,11 @@ Build an AI-powered application that evaluates a resume against a job descriptio
 
 ### Technologies
 
+![Java](https://img.shields.io/badge/Java-25-orange)
+![Spring AI](https://img.shields.io/badge/Spring-AI-6DB33F)
+![OpenAI](https://img.shields.io/badge/OpenAI-API-black)
+![Apache Tika](https://img.shields.io/badge/Apache-Tika-red)
+
 * Java
 * Spring Boot
 * Spring AI
@@ -148,6 +165,15 @@ Develop a secure subscription management system with authentication, authorizati
 
 ### Technologies
 
+![Java](https://img.shields.io/badge/Java-25-orange?logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.5-6DB33F?logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?logo=springsecurity&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-Authentication-000000?logo=jsonwebtokens&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-005571)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+
 * Java
 * Spring Boot
 * Spring Security
@@ -174,7 +200,7 @@ Develop a secure subscription management system with authentication, authorizati
 * Business logic implementation
 * Layered architecture
 
-**GitHub Repository:** https://github.com/ornella28/resumeEvaluator-SpringAi.git
+**GitHub Repository:** https://github.com/ornella28/subscriptionManagementPlatform-RESTAPI.git
 
 ---
 
@@ -187,6 +213,14 @@ Develop a secure subscription management system with authentication, authorizati
 Build a backend system for managing products, categories, customers, and orders.
 
 ### Technologies
+
+![Java](https://img.shields.io/badge/Java-25-orange?logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.5-6DB33F?logo=springboot&logoColor=white)
+![Spring_Data_JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?logo=spring&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![REST_API](https://img.shields.io/badge/REST_API-005571)
+![MapStruct](https://img.shields.io/badge/MapStruct-Mapper-blue)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
 * Java
 * Spring Boot
