@@ -203,8 +203,89 @@ Develop a secure subscription management system with authentication, authorizati
 **GitHub Repository:** https://github.com/ornella28/subscriptionManagementPlatform-RESTAPI.git
 
 ---
+## SprintaIso – Full-Stack Application Maintenance & Enhancement
 
+### Overview
 
+SprintaIso is a software engineering project where my team and I worked on maintaining and improving an existing full-stack application. Instead of building a project from scratch, we were given an existing codebase and challenged to understand its architecture, identify areas for improvement, fix bugs, and implement new features.
+
+This project strengthened my ability to work with unfamiliar code, debug backend applications, collaborate with teammates, and deliver improvements while maintaining code quality.
+
+---
+
+### Technologies
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?logo=prisma&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-Authentication-000000?logo=jsonwebtokens&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-005571)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+
+### Architecture
+
+```mermaid
+flowchart TB
+    User["User"] --> Frontend["Frontend<br/>React + Vite + TypeScript"]
+
+    Frontend -->|"HTTPS / REST requests"| API["Backend API<br/>Node.js + Express + TypeScript"]
+
+    API --> Auth["Authentication & Authorization<br/>JWT"]
+    API --> Routes["Application Routes"]
+
+    Routes --> UserRoutes["User & Profile"]
+    Routes --> DealRoutes["Deals"]
+    Routes --> PaymentRoutes["Payments"]
+    Routes --> AdminRoutes["Administration"]
+
+    UserRoutes --> Services["Service & Business Logic"]
+    DealRoutes --> Services
+    PaymentRoutes --> Services
+    AdminRoutes --> Services
+
+    Services --> Prisma["Prisma ORM"]
+    Prisma --> PostgreSQL[("PostgreSQL")]
+
+    API --> Redis[("Redis<br/>Caching & token management")]
+
+    API --> Security["Security Layer<br/>Validation · Rate limiting<br/>Security event logging"]
+
+    DevTools["Development Environment<br/>Docker · GitHub · pnpm<br/>ESLint · Snyk"] -.-> Frontend
+    DevTools -.-> API
+    DevTools -.-> PostgreSQL
+    DevTools -.-> Redis
+```
+
+### Key Contributions
+
+- Analyzed and understood an existing full-stack codebase.
+- Implemented new backend features and improved existing functionality.
+- Fixed bugs and resolved issues discovered during testing.
+- Improved REST API endpoints and backend logic.
+- Worked with JWT authentication and authorization.
+- Used Docker to run the application locally.
+- Collaborated with teammates using Git and GitHub.
+  
+### What I Learned
+
+Through this project I learned how to:
+
+- Read and understand an unfamiliar codebase.
+- Navigate a real-world software architecture.
+- Debug backend applications efficiently.
+- Improve existing software instead of only building new applications.
+- Collaborate effectively using Git and version control.
+- Analyze requirements and implement technical solutions as part of a development team.
+
+  ### Repository
+
+  🔗 **GitHub Repository:**  https://github.com/ornella28/SprintaIso.git
+
+---------
 
 ## E-Commerce Platform
 
