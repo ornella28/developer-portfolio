@@ -283,7 +283,7 @@ Through this project I learned how to:
 
   ### Repository
 
-  🔗 **GitHub Repository:**  https://github.com/ornella28/SprintaIso.git
+  🔗 **GitHub Repository:**  https://github.com/internDCANAM/Sprinta.git
 
 ---------
 
